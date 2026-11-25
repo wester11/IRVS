@@ -15,7 +15,7 @@ spec:
       containers:
         - name: web
           # образ собирается в github actions из lab1-docker
-          image: ghcr.io/wester11/irvs-notes:1.0
+          image: ghcr.io/wester11/irvs-notes:1.1
           ports:
             - containerPort: 8000
           envFrom:

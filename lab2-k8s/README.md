@@ -3,7 +3,9 @@
 Манифесты для сайта из lab1-docker: postgres в StatefulSet (данные на PVC) и сайт в Deployment.
 Все лежит в namespace `slavkin`.
 
-Образ сайта собирает github actions (см. `.github/workflows/build.yml`) и кладет в `ghcr.io/wester11/irvs-notes:1.0`.
+Образ сайта собирает github actions (см. `.github/workflows/build.yml`) и кладет в `ghcr.io/wester11/irvs-notes:1.1`.
+
+Образ postgres в `db.yaml` взят с зеркала `mirror.gcr.io`: с docker hub нода кластера не смогла скачать (таймаут).
 
 ## Перед запуском
 

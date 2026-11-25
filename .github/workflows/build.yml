@@ -27,5 +27,5 @@ jobs:
         with:
           context: lab1-docker
           push: true
-          tags: ghcr.io/wester11/irvs-notes:1.0
+          tags: ghcr.io/wester11/irvs-notes:1.1
           labels: org.opencontainers.image.source=https://github.com/wester11/IRVS

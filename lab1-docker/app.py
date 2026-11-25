@@ -13,6 +13,7 @@ def get_conn():
         dbname=os.environ.get("DB_NAME", "notes"),
         user=os.environ.get("DB_USER", "notes"),
         password=os.environ["DB_PASSWORD"],
+        connect_timeout=3,
     )
 
 

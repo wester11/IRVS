@@ -26,7 +26,8 @@ spec:
     spec:
       containers:
         - name: postgres
-          image: postgres:16-alpine
+          # с docker hub нода не качала (таймаут), взял зеркало гугла, образ тот же
+          image: mirror.gcr.io/library/postgres:16-alpine
           ports:
             - containerPort: 5432
           env:
