@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Заметки</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Заметки</h1>
+
+    <form action="/add" method="post" class="add">
+        <input type="text" name="text" placeholder="Что записать?" required>
+        <button type="submit">Добавить</button>
+    </form>
+
+    {% if notes %}
+    <ul>
+        {% for id, text, created in notes %}
+        <li>
+            <span>{{ text }}</span>
+            <small>{{ created.strftime("%d.%m.%Y %H:%M") }}</small>
+            <form action="/delete/{{ id }}" method="post">
+                <button type="submit">удалить</button>
+            </form>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>Пока ничего нет.</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+kubeconfig*
+*-config.yaml
+students.yaml
+secret.yaml

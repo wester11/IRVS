@@ -1,0 +1,4 @@
+kubeconfig*
+*-config.yaml
+students.yaml
+secret.yaml
